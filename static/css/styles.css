@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9rem 1.5rem;
+    background: #1f4b99;
+    color: #fff;
+}
+
+.brand {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.topbar nav {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-user {
+    opacity: 0.85;
+}
+
+.inline {
+    display: inline;
+    margin: 0;
+}
+
+.topbar button,
+.button,
+.form-card button,
+.filters button {
+    background: #2563eb;
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    padding: 0.45rem 0.8rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.topbar button {
+    background: #0f766e;
+}
+
+.container {
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 0 1rem 2rem;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary {
+    background: #fff;
+    border: 1px solid #d9e2ec;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+}
+
+.messages {
+    list-style: none;
+    padding: 0;
+}
+
+.messages li {
+    padding: 0.7rem 1rem;
+    border-radius: 6px;
+    background: #d1fae5;
+    color: #065f46;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #d9e2ec;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.7rem 0.8rem;
+    border-bottom: 1px solid #e4e7eb;
+}
+
+th {
+    background: #eef2ff;
+}
+
+.form-card,
+.filters {
+    background: #fff;
+    border: 1px solid #d9e2ec;
+    border-radius: 6px;
+    padding: 1rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 480px;
+}
+
+.filters {
+    max-width: none;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    align-items: end;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.95rem;
+}
+
+input, select {
+    padding: 0.45rem 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+.errorlist {
+    color: #b91c1c;
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+button.danger {
+    background: #b91c1c;
+}
